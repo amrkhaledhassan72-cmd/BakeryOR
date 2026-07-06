@@ -1,0 +1,783 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Alegreya Sans", sans-serif;
+  list-style: none;
+}
+html {
+  scroll-behavior: smooth;
+}
+.clearfix {
+  clear: both;
+}
+.container {
+  width: 80%;
+  margin: auto;
+  padding-block: 100px;
+  /* background-color: chocolate; */
+}
+/* start navbar section */
+header {
+  position: absolute;
+  position: fixed;
+  top: -111px;
+  left: 0;
+  width: 100%;
+  z-index: 99999;
+}
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  min-height: 97px;
+}
+header .logo img {
+  /* height: 40px; */
+  width: 50%;
+}
+header nav {
+  /* flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; */
+  float: right;
+  height: 100%;
+  padding: 12px 10px;
+  padding-right: 0;
+  vertical-align: middle;
+  display: table-cell;
+}
+header nav ul {
+  display: flex;
+}
+@media (max-width: 767px) {
+  header nav ul {
+    display: none;
+  }
+  header nav ul li a {
+    padding: 15px !important;
+  }
+}
+header nav ul li a {
+  padding: 40px 10px;
+  display: block;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+  position: relative;
+  z-index: 2;
+}
+header nav ul li a.active,
+header nav ul li a:hover {
+  color: #e0c682;
+  border-top: 2px solid #ff5722;
+}
+/* start list blog  */
+nav ul li {
+  position: relative;
+  display: inline-block;
+  list-style: none;
+}
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #4b4d49;
+  min-width: 180px;
+  list-style: none;
+  z-index: 1000;
+}
+.dropdown-menu li {
+  width: 100%;
+}
+.dropdown-menu li a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 20px;
+  display: block;
+  width: 100%;
+  transition: background-color 0.3s;
+  font-size: 14px;
+  text-align: left;
+}
+.dropdown-menu li a:hover {
+  background-color: #5a5c58;
+  color: #fff;
+}
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+/* start list blog  */
+/* end navbar section */
+/* start header section */
+#header {
+  /* background-image: url(../img/drew-coffman-1872.jpg); */
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.307)), url(../img/drew-coffman-1872.jpg);
+  background-size: cover;
+  height: 100vh;
+  overflow: auto;
+  background-position: center;
+  /* position: relative;
+  z-index: 1001; */
+}
+.headerContent {
+  /* background-color: aqua; */
+  text-align: center;
+  width: 50%;
+  margin: auto;
+  margin-top: 200px;
+}
+.headerContent p {
+  /* background-color: red; */
+  font-size: 22px;
+  line-height: 41px;
+  margin: 0 0 5px;
+  color: white;
+  text-transform: capitalize;
+}
+.headerContent h1 {
+  /* background-color: blue; */
+  font-size: 76px;
+  line-height: 92px;
+  margin: 0 0 18px;
+  color: white;
+  font-weight: 400;
+  text-transform: capitalize;
+}
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+.btn {
+  text-decoration: none;
+  padding: 14px 34px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 4px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  transition: all 0.4s ease;
+  display: inline-block;
+}
+.btn-filled {
+  background-color: #ff0000;
+  text-decoration: none;
+  color: white;
+}
+.btn-filled:hover {
+  background-color: white;
+  border-color: black;
+  transform: translateY(-2px);
+  color: black;
+}
+.btn-outline {
+  background-color: transparent;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+.btn-outline:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+.mouse-container {
+  width: 30px;
+  height: 50px;
+  border: 2px solid white;
+  border-radius: 20px;
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.mouse-wheel {
+  width: 6px;
+  height: 6px;
+  background-color: white;
+  border-radius: 50%;
+  margin-top: 8px;
+  animation: anabb 1.5s infinite;
+}
+@keyframes anabb {
+  0% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+}
+
+/* end header section */
+/* start who are you  */
+#WhoAreYou {
+  /* background-color: blue; */
+}
+.WhoAreYouImg {
+  /* background-color: rgb(21, 255, 0); */
+  float: left;
+  text-align: center;
+  width: 50%;
+}
+.WhoAreYouImg img {
+  /* background-color: blue; */
+  /* width: 60%; */
+  max-width: 100%;
+  text-align: left;
+}
+.WhoAreYouText {
+  /* background-color: rgb(255, 0, 0); */
+  width: 50%;
+  float: left;
+  padding: 0 20px;
+  padding-inline: 100px;
+  /* padding-top: 50px; */
+}
+.WhoAreYouText h2 {
+  /* background-color: rgb(0, 255, 4); */
+  font-size: 32px;
+  line-height: 45px;
+  margin: 0 0 25px;
+  color: black;
+  font-weight: 400;
+}
+.WhoAreYouText p {
+  /* background-color: rgb(255, 0, 0); */
+  font-size: 17px;
+  line-height: 32px;
+  font-weight: 400;
+}
+.WhoAreYouText ul {
+  /* background-color: rgb(166, 255, 0); */
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.WhoAreYouText ul li {
+  /* background-color: rgb(234, 0, 255); */
+  font-size: 17px;
+  line-height: 32px;
+  color: #686868;
+}
+.WhoAreYouText ul i {
+  width: 44px;
+  height: 44px;
+  border-radius: 100%;
+  line-height: 44px;
+  font-size: 20px;
+  top: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  line-height: 44px;
+  font-size: 20px;
+  color: red;
+}
+.WhoAreYouText ul span {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.3;
+  margin: 10px;
+}
+/* end who are you  */
+/* start Our Location */
+#OurLocation {
+  background-color: #eee;
+  width: 100%;
+  padding: 55px 0;
+}
+.OurLocationImg {
+  /* background-color: red; */
+  float: left;
+  width: 50%;
+  padding-left: 25px;
+}
+.OurLocationImg img {
+  /* background-color: green; */
+  float: left;
+  width: 75%;
+  /* max-width: 100%; */
+  font-size: 17px;
+  font-weight: 400px;
+  text-align: start;
+}
+
+.OurLocationText {
+  /* background-color: blue; */
+  float: left;
+  width: 50%;
+  font-weight: 400px;
+  margin: 150px 0;
+  padding-right: 25px;
+  font-size: 17px;
+}
+.OurLocationText p {
+  /* background-color: yellow; */
+  line-height: 30px;
+  color: #686868;
+}
+.OurLocationText h2 {
+  font-size: 32px;
+  font-family: "Alegreya";
+  font-weight: 100;
+}
+.OurLocationText .p-1 {
+  margin: 15px 0;
+  /* line-height: 25px; */
+  font-size: 17px;
+}
+/* endc Our Location */
+/* strat Our Baking  */
+#OurBaking {
+  /* background-color: aqua; */
+  /* display: flex;
+  flex-wrap: wrap; */
+  width: 100%;
+  /* padding: 10px 0; */
+  padding-top: 0px;
+}
+.perant {
+  /* background-color: rgb(234, 0, 255); */
+  text-align: center;
+  margin: 10px;
+  margin-bottom: 50px;
+}
+.perant h3 {
+  /* background-color: rgb(38, 255, 0); */
+  padding: 10px 0 45px;
+  font-size: 30px;
+  font-family: "Alegreya";
+  font-weight: 100;
+  line-height: 1.3;
+}
+.perant p {
+  /* background-color: rgb(255, 60, 0); */
+  font-size: 17px;
+  color: #686868;
+  /* padding-bottom: 60px; */
+}
+.OurBakingImg {
+  width: 33%;
+  text-align: center;
+  /* width: 90%; */
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  display: inline-block;
+}
+.OurBakingImg img {
+  /* background-color: rgb(136, 0, 255); */
+  width: 85%;
+
+  height: auto;
+}
+.OurBakingImg h4 {
+  /* background-color: rgb(162, 255, 0); */
+  /* width: 32.3%; */
+  font-family: "Alegreya";
+  font-weight: 100;
+  font-size: 22px;
+  margin: 20px 0 10px;
+}
+.OurBakingImg p {
+  /* background-color: rgb(255, 0, 119); */
+  /* width: 32.3%; */
+  font-size: 17px;
+  color: #686868;
+  line-height: 1.86em;
+  padding: 0 20%;
+}
+/* end Our Baking  */
+/* start contact information */
+#Contact-Information {
+  background-color: #f9f9f9;
+  padding: 80px 0;
+  font-family: sans-serif;
+}
+#Contact-Information .container {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 60px;
+  padding: 0 20px;
+  align-items: flex-start;
+}
+.content-side {
+  flex: 1;
+}
+.contact-info h2 {
+  font-family: "Alegreya";
+  font-weight: 100;
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 20px;
+}
+.contact-info .desc {
+  color: #777;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+.contact-info .sub-title {
+  font-weight: 100;
+  margin-bottom: 25px;
+  color: #444;
+}
+.contact-list {
+  list-style: none;
+  padding: 0;
+}
+.contact-list li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  color: #666;
+}
+.icon-box {
+  background-color: rgb(244, 67, 54);
+  color: white;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  margin-right: 15px;
+  font-size: 14px;
+}
+.map-container {
+  flex: 1;
+  border: 1px solid #ddd;
+}
+@media (max-width: 992px) {
+  #Contact-Information .container {
+    flex-direction: column;
+  }
+  .content-side,
+  .map-container {
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  iframe {
+    width: 100% !important; /* يخلي الخريطة على قد عرض الشاشة بالظبط */
+    height: auto;
+  }
+}
+/* end contact information */
+/* start main footer */
+#main-footer {
+  background-color: #403d38;
+  color: #ccc;
+  padding: 15px 33px 20px 57px;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.footer-column {
+  flex: 1;
+  min-width: 50px;
+  position: relative;
+  padding: 40px;
+  overflow: hidden;
+  /* color: white;
+  font-family: "Alegreya";
+  font-weight: 100; */
+}
+.footer-column h3 {
+  color: white;
+  font-family: "Alegreya";
+  font-weight: 100;
+  padding-bottom: 15px;
+}
+.footer-column h4 {
+  color: #fff;
+  margin-bottom: 20px;
+  font-size: 17px;
+  font-family: "Alegreya";
+  font-weight: 100;
+}
+.footer-column .p1 {
+  font-size: 16px;
+  color: #969696;
+  margin-bottom: 20px;
+  line-height: 1.86em;
+}
+.footer-column .p2 {
+  font-size: 16px;
+  color: #969696;
+}
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-column ul li {
+  margin-bottom: 10px;
+  border-bottom: 1px solid #444;
+  padding-bottom: 5px;
+  color: #969696;
+}
+.special-list {
+  list-style: none;
+}
+.special-list li {
+  position: relative;
+  padding: 12px 0 12px 25px;
+  border-bottom: 1px solid #444;
+  color: #ccc;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+.special-list li:last-child {
+  border-bottom: none;
+}
+.special-list li::before {
+  content: ">";
+  position: absolute;
+  left: 0;
+  color: #888;
+  font-weight: bold;
+  font-family: monospace;
+}
+.FooterImg {
+  position: absolute;
+  bottom: 159px;
+  /* transform: translate(-50%, -10%); */
+  opacity: 0.3;
+  width: 80%;
+  pointer-events: none;
+  z-index: 1;
+}
+.special-list-icon {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 2;
+}
+.special-list-icon span {
+  display: flex;
+  align-items: self-start;
+  padding: 15px 0;
+  border-bottom: 1px solid #444;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #969696;
+  /* margin-bottom: 20px; */
+}
+.special-list-icon span:last-child {
+  border-bottom: none;
+}
+.special-list-icon i {
+  margin-right: 15px;
+  width: 10px;
+  display: flex;
+  align-items: flex-start;
+}
+/* end main footer */
+/* start  footer-buttom */
+#footer-buttom {
+  background-color: #353330;
+  padding-top: 20px;
+  /* padding-bottom: 20px; */
+  text-align: center;
+}
+.footer-logo-img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+.footer-buttomText p {
+  color: #777777;
+  font-size: 15px;
+  padding: 0 0 22px 0;
+}
+.icon {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  font-size: 16px;
+}
+.icon a {
+  width: 39px;
+  height: 39px;
+  background-color: #444;
+  color: #969696;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+  /* transform: 0.5s ease-in-out; */
+}
+.icon a.fb:hover {
+  background-color: #3b5998;
+  color: white;
+}
+.icon a.gp:hover {
+  background-color: #dd4b39;
+  color: white;
+}
+.icon a.in:hover {
+  background-color: #007bb5;
+  color: white;
+}
+.icon a.tw:hover {
+  background-color: #00aced;
+  color: white;
+}
+/* end  footer-buttom */
+/* start back scroll */
+#backToTop {
+  position: fixed;
+  bottom: 20px;
+  right: 14px;
+  border: none;
+  outline: none;
+  background-color: #555;
+  color: white;
+  cursor: pointer;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  font-size: 18px;
+  transition: all 0.3s ease-in-out;
+  z-index: 1000;
+  text-decoration: none;
+}
+#backToTop i {
+  display: flex;
+  text-align: center;
+  justify-self: center;
+  position: relative;
+  top: 11px;
+  left: 5px;
+}
+
+#backToTop:hover {
+  background-color: #eee;
+}
+
+/* end back scroll */
+
+/* Large & Medium Devices */
+@media (max-width: 992px) {
+  .container {
+    width: 90%;
+    padding-block: 50px;
+  }
+
+  /* Part 2: Header Content */
+  .headerContent {
+    width: 85%;
+    margin-top: 150px;
+  }
+  .headerContent h1 {
+    font-size: 55px;
+    line-height: 1.2;
+  }
+
+  /* Part 3 & 4: Who Are You & Our Location */
+  .WhoAreYouImg,
+  .WhoAreYouText,
+  .OurLocationImg,
+  .OurLocationText {
+    width: 100%;
+    float: none;
+    padding-inline: 20px;
+    text-align: center;
+  }
+
+  .WhoAreYouText,
+  .OurLocationText {
+    margin: 30px 0;
+  }
+
+  .WhoAreYouImg img,
+  .OurLocationImg img {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  /* Part 5: Our Baking */
+  .OurBakingImg {
+    width: 100%;
+    margin-bottom: 40px;
+    display: block;
+  }
+  .OurBakingImg p {
+    padding: 0 10%;
+  }
+
+  /* Part 7: Main Footer */
+  .footer-column {
+    flex: 1 1 45%; /* عمودين في الصف */
+  }
+}
+/* Small Devices */
+@media (max-width: 767px) {
+  /* Part 1: Navbar */
+  header .container {
+    flex-direction: column;
+    min-height: auto;
+    padding-block: 20px;
+  }
+  header .logo img {
+    width: 120px;
+  }
+  /* Part 2: Hero Buttons */
+  .hero-buttons {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+  .btn {
+    width: 100%;
+    max-width: 250px;
+  }
+
+  /* Part 2: Header Text */
+  .headerContent h1 {
+    font-size: 40px;
+  }
+
+  /* Part 5: Our Baking */
+  .OurBakingImg p {
+    padding: 0 5%;
+  }
+
+  /* Part 7: Footer Columns */
+  .footer-column {
+    flex: 1 1 100%;
+    padding: 20px;
+  }
+
+  /* Part 8: Bottom Footer */
+  .footer-buttomText p {
+    font-size: 13px;
+  }
+}
+@media (max-width: 480px) {
+  #Contact-Information .container {
+    padding: 0 10px;
+  }
+  .map-container iframe {
+    height: 300px;
+  }
+}
